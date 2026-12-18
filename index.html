@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafi Yasin Ramadhan — Portofolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        utama: '#059669',
+                        aksen: '#F59E0B',
+                        gelap: '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-stone-50 text-stone-800 font-sans">
+
+    <!-- Awal section Navbar -->
+    <nav class="bg-white border-b border-stone-200 sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-5 flex justify-between items-center h-16">
+
+            <a href="#home" class="text-lg md:text-xl font-bold text-gelap hover:text-utama transition">
+                Rafi Yasin Ramadhan
+            </a>
+
+            <!-- Menu navigasi desktop -->
+            <div class="hidden md:flex items-center space-x-7 text-sm font-medium">
+                <a href="#home" class="text-stone-600 hover:text-utama focus:text-utama transition">Home</a>
+                <a href="#tentang" class="text-stone-600 hover:text-utama focus:text-utama transition">Tentang</a>
+                <a href="#proyek" class="text-stone-600 hover:text-utama focus:text-utama transition">Proyek</a>
+                <a href="#kontak" class="px-4 py-2 rounded-lg bg-gelap text-white hover:bg-utama active:scale-95 transition">Kontak</a>
+            </div>
+
+            <!-- Tombol hamburger untuk menu mobile -->
+            <button id="menu-btn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden p-2 rounded-lg text-stone-700 hover:bg-stone-100 transition">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Menu navigasi mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-stone-200 px-5 py-3 space-y-2">
+            <a href="#home" class="block py-2 text-stone-700 hover:text-utama transition">Home</a>
+            <a href="#tentang" class="block py-2 text-stone-700 hover:text-utama transition">Tentang</a>
+            <a href="#proyek" class="block py-2 text-stone-700 hover:text-utama transition">Proyek</a>
+            <a href="#kontak" class="block py-2 rounded-lg bg-gelap text-white text-center font-semibold hover:bg-utama transition">Kontak</a>
+        </div>
+    </nav>
+    <!-- Akhir section Navbar -->
+
+
+    <!-- Awal section Hero -->
+    <section id="home" class="scroll-mt-16 bg-gradient-to-b from-gelap via-stone-900 to-emerald-950 text-white py-20 px-5 text-center">
+
+        <div class="w-24 h-24 rounded-2xl rotate-3 bg-utama border-2 border-aksen mx-auto flex items-center justify-center shadow-xl mb-7">
+            <span class="-rotate-3 font-mono text-2xl font-extrabold">RYR</span>
+        </div>
+
+        <h1 class="text-4xl md:text-6xl font-extrabold mb-3">
+            Rafi Yasin Ramadhan
+        </h1>
+
+        <p class="font-mono text-sm md:text-base text-aksen mb-8">
+            Front-End Developer | UI Designer
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3.5 justify-center">
+            <a href="#proyek" class="px-7 py-3.5 rounded-lg bg-utama font-semibold hover:bg-emerald-500 active:scale-95 focus:ring-2 focus:ring-aksen transition">
+                Lihat Proyek
+            </a>
+
+            <a href="#kontak" class="px-7 py-3.5 rounded-lg bg-white/10 border border-white/20 font-semibold hover:bg-white/20 active:scale-95 transition">
+                Hubungi Saya
+            </a>
+        </div>
+    </section>
+    <!-- Akhir section Hero -->
+
+
+    <!-- Awal section About -->
+    <section id="tentang" class="scroll-mt-16 py-16 md:py-24 max-w-5xl mx-auto px-5">
+
+        <h2 class="text-2xl md:text-3xl font-bold text-gelap mb-8 border-l-4 border-utama pl-4">
+            Tentang Saya
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
+
+            <!-- Deskripsi singkat tentang diri -->
+            <div class="space-y-4 text-stone-600 leading-relaxed">
+                <p>
+                    Halo! Saya Rafi, mahasiswa Informatika yang lagi fokus mendalami pengembangan web sisi front-end dan desain antarmuka. Saya suka ngubah desain mentah di Figma jadi halaman web yang beneran jalan dan nyaman dibuka di HP maupun laptop.
+                </p>
+
+                <p>
+                    Awalnya saya mulai belajar dari iseng bikin halaman web statis buat tugas kuliah, tapi lama-lama keterusan ngoprek CSS, JavaScript, sampai akhirnya jatuh cinta sama Tailwind CSS karena bikin proses slicing jauh lebih cepat.
+                </p>
+
+                <p>
+                    Kalau lagi nggak di depan VS Code, biasanya saya ngabisin waktu buat nyari referensi desain web, main game kasual, atau sekadar ngopi sambil baca artikel teknologi.
+                </p>
+            </div>
+
+            <!-- Daftar teknologi dan tools yang digunakan -->
+            <div class="bg-white p-6 rounded-xl border border-stone-200 shadow-sm">
+                <h3 class="font-mono text-sm font-bold uppercase text-stone-500 mb-4">
+                    Tech Stack &amp; Tools
+                </h3>
+
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-3.5 py-1.5 rounded-md text-sm font-medium bg-stone-100 hover:bg-utama hover:text-white transition">HTML5</span>
+                    <span class="px-3.5 py-1.5 rounded-md text-sm font-medium bg-stone-100 hover:bg-utama hover:text-white transition">CSS3</span>
+                    <span class="px-3.5 py-1.5 rounded-md text-sm font-medium bg-stone-100 hover:bg-utama hover:text-white transition">JavaScript</span>
+                    <span class="px-3.5 py-1.5 rounded-md text-sm font-medium bg-emerald-50 text-utama border border-emerald-200 hover:bg-utama hover:text-white transition">Tailwind CSS</span>
+                    <span class="px-3.5 py-1.5 rounded-md text-sm font-medium bg-stone-100 hover:bg-utama hover:text-white transition">React</span>
+                    <span class="px-3.5 py-1.5 rounded-md text-sm font-medium bg-stone-100 hover:bg-utama hover:text-white transition">Figma</span>
+                    <span class="px-3.5 py-1.5 rounded-md text-sm font-medium bg-stone-100 hover:bg-utama hover:text-white transition">Git &amp; GitHub</span>
+                    <span class="px-3.5 py-1.5 rounded-md text-sm font-medium bg-amber-50 text-amber-800 border border-amber-200 hover:bg-aksen hover:text-gelap transition">UI Slicing</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- Akhir section About -->
+
+
+    <!-- Awal section Projects -->
+    <section id="proyek" class="scroll-mt-16 py-16 md:py-24 bg-white border-t border-stone-200">
+
+        <div class="max-w-5xl mx-auto px-5">
+
+            <h2 class="text-2xl md:text-3xl font-bold text-gelap border-l-4 border-aksen pl-4 mb-2">
+                Proyek yang Pernah Dibuat
+            </h2>
+
+            <p class="text-stone-500 mb-10 pl-5">
+                Beberapa hasil latihan slicing dan proyek kecil-kecilan.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Card proyek Web Kasir Kafe -->
+                <div class="bg-stone-50 rounded-xl border border-stone-200 overflow-hidden flex flex-col hover:border-utama hover:shadow-md transition">
+
+                    <!-- Placeholder gambar proyek menggunakan HTML -->
+                    <div class="h-44 bg-gradient-to-br from-utama to-gelap flex flex-col items-center justify-center text-white">
+                        <span class="text-5xl mb-2">🛒</span>
+                        <span class="font-bold text-lg">Web Kasir Kafe</span>
+                    </div>
+
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="text-lg font-bold text-gelap mb-2">
+                            Web Kasir Kafe
+                        </h3>
+
+                        <p class="text-stone-600 text-sm mb-5 flex-1">
+                            Tampilan sistem kasir sederhana untuk kafe lokal, lengkap dengan daftar menu, hitung total pesanan otomatis, dan cetak struk.
+                        </p>
+
+                        <button type="button" class="w-full py-2.5 rounded-lg border border-gelap text-gelap text-sm font-semibold hover:bg-gelap hover:text-white active:scale-95 focus:ring-2 focus:ring-utama transition">
+                            Lihat Detail
+                        </button>
+                    </div>
+                </div>
+
+
+                <!-- Card proyek Kalkulator Sederhana -->
+                <div class="bg-stone-50 rounded-xl border border-stone-200 overflow-hidden flex flex-col hover:border-utama hover:shadow-md transition">
+
+                    <!-- Placeholder gambar proyek menggunakan HTML -->
+                    <div class="h-44 bg-gradient-to-br from-utama to-gelap flex flex-col items-center justify-center text-white">
+                        <span class="text-5xl mb-2">🧮</span>
+                        <span class="font-bold text-lg">Kalkulator</span>
+                    </div>
+
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="text-lg font-bold text-gelap mb-2">
+                            Kalkulator Sederhana
+                        </h3>
+
+                        <p class="text-stone-600 text-sm mb-5 flex-1">
+                            Aplikasi kalkulator berbasis web dengan operasi hitung dasar dan tampilan tombol yang responsif menggunakan JavaScript.
+                        </p>
+
+                        <button type="button" class="w-full py-2.5 rounded-lg border border-gelap text-gelap text-sm font-semibold hover:bg-gelap hover:text-white active:scale-95 focus:ring-2 focus:ring-utama transition">
+                            Lihat Detail
+                        </button>
+                    </div>
+                </div>
+
+
+                <!-- Card proyek Bakpia Pathok Jogja -->
+                <div class="bg-stone-50 rounded-xl border border-stone-200 overflow-hidden flex flex-col hover:border-utama hover:shadow-md transition">
+
+                    <!-- Placeholder gambar proyek menggunakan HTML -->
+                    <div class="h-44 bg-gradient-to-br from-utama to-gelap flex flex-col items-center justify-center text-white">
+                        <span class="text-5xl mb-2">🥮</span>
+                        <span class="font-bold text-lg">Bakpia Pathok Jogja</span>
+                    </div>
+
+                    <div class="p-5 flex-1 flex flex-col">
+                        <h3 class="text-lg font-bold text-gelap mb-2">
+                            Bakpia Pathok Jogja
+                        </h3>
+
+                        <p class="text-stone-600 text-sm mb-5 flex-1">
+                            Slicing desain landing page UMKM oleh-oleh bakpia dengan katalog varian rasa, daftar harga, dan tombol pesan langsung via WhatsApp.
+                        </p>
+
+                        <button type="button" class="w-full py-2.5 rounded-lg border border-gelap text-gelap text-sm font-semibold hover:bg-gelap hover:text-white active:scale-95 focus:ring-2 focus:ring-utama transition">
+                            Lihat Detail
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Akhir section Projects -->
+
+
+    <!-- Awal section Footer -->
+    <footer id="kontak" class="scroll-mt-16 bg-gelap text-stone-400 py-12 px-5">
+
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-stone-800 text-sm">
+
+            <!-- Informasi kontak -->
+            <div>
+                <h3 class="text-white font-bold mb-3">Info Kontak</h3>
+                <p class="mb-1.5">Email: rafi.yasin@email.com</p>
+                <p class="mb-1.5">WhatsApp: 0812-9876-5432</p>
+                <p>Domisili: Yogyakarta, Indonesia</p>
+            </div>
+
+            <!-- Navigasi footer -->
+            <div>
+                <h3 class="text-white font-bold mb-3">Navigasi</h3>
+
+                <ul class="space-y-1.5">
+                    <li><a href="#home" class="hover:text-aksen transition">Home</a></li>
+                    <li><a href="#tentang" class="hover:text-aksen transition">Tentang</a></li>
+                    <li><a href="#proyek" class="hover:text-aksen transition">Proyek</a></li>
+                    <li><a href="#kontak" class="hover:text-aksen transition">Kontak</a></li>
+                </ul>
+            </div>
+
+            <!-- Media sosial -->
+            <div>
+                <h3 class="text-white font-bold mb-3">Media Sosial</h3>
+
+                <div class="flex gap-2">
+                    <a href="#" class="px-3.5 py-1.5 rounded-lg bg-stone-800 text-stone-200 hover:bg-utama hover:text-white transition">GitHub</a>
+                    <a href="#" class="px-3.5 py-1.5 rounded-lg bg-stone-800 text-stone-200 hover:bg-utama hover:text-white transition">LinkedIn</a>
+                    <a href="#" class="px-3.5 py-1.5 rounded-lg bg-stone-800 text-stone-200 hover:bg-utama hover:text-white transition">Instagram</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Copyright website -->
+        <p class="pt-6 text-center text-xs text-stone-500">
+            &copy; 2026 Rafi Yasin Ramadhan — Tugas Praktikum Tailwind CSS.
+        </p>
+
+    </footer>
+    <!-- Akhir section Footer -->
+
+
+    <!-- Awal script hamburger -->
+    <script>
+        // Mengambil elemen tombol hamburger dan menu mobile
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        // Mengatur tampilan menu ketika tombol hamburger diklik
+        menuBtn.addEventListener('click', () => {
+            const isOpen = mobileMenu.classList.toggle('hidden') === false;
+
+            menuBtn.setAttribute('aria-expanded', String(isOpen));
+            menuBtn.setAttribute('aria-label', isOpen ? 'Tutup menu' : 'Buka menu');
+        });
+
+        // Menutup menu setelah salah satu link dipilih
+        mobileMenu.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuBtn.setAttribute('aria-expanded', 'false');
+                menuBtn.setAttribute('aria-label', 'Buka menu');
+            });
+        });
+    </script>
+    <!-- Akhir script hamburger -->
+
+</body>
+</html>
